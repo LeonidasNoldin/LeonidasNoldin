@@ -30,10 +30,8 @@ Além do código, participo com frequência de **ações filantrópicas** e tenh
 
 ## 🎯 Foco atual
 
-- ☕ Aprofundando em **Java** (orientação a objetos, coleções, exceções)
-- 🌱 Estudando **Spring** para construir APIs
-- 🗄️ Modelagem e consultas em **MySQL** com MySQL Workbench
-- 🧩 Desenvolvendo meu **projeto de portfólio** (Java + Spring + MySQL)
+- 💼 Buscando uma vaga como **desenvolvedor back-end Java** para ingressar no mercado de trabalho
+- 🎓 Recém-formado no **+Devs2Blu (SESI/SENAI)**
 
 ---
 
