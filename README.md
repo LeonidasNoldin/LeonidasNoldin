@@ -12,7 +12,7 @@
 
 ## 👋 Sobre mim
 
-Sou **desenvolvedor back-end Java**, formado no programa **+Devs2Blu (SESI/SENAI)**. Busco construir uma base sólida em lógica de programação, banco de dados e boas práticas, e transformar o que aprendo em projetos reais.
+Sou **desenvolvedor back-end Java**, formado no programa **+Devs2Blu (BLUSOFT)**. Busco construir uma base sólida em lógica de programação, banco de dados e boas práticas, e transformar o que aprendo em projetos reais.
 
 Além do código, participo com frequência de **ações filantrópicas** e tenho **boa oratória**, o que me ajuda a comunicar ideias com clareza e a trabalhar bem em equipe.
 
