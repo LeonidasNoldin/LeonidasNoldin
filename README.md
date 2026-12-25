@@ -31,7 +31,7 @@ Além do código, participo com frequência de **ações filantrópicas** e tenh
 ## 🎯 Foco atual
 
 - 💼 Buscando uma vaga como **desenvolvedor back-end Java** para ingressar no mercado de trabalho
-- 🎓 Recém-formado no **+Devs2Blu (SESI/SENAI)**
+- 🎓 Recém-formado no **+Devs2Blu (BLUSOFT)**
 
 ---
 
