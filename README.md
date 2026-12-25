@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b27&height=150&section=header&text=Le%C3%B4nidas&fontColor=70a5fd&fontSize=46&fontAlignY=40&desc=Desenvolvedor%20Java%20em%20forma%C3%A7%C3%A3o&descColor=a9b1d6&descAlignY=62" alt="Cabeçalho" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b27&height=150&section=header&text=Le%C3%B4nidas&fontColor=70a5fd&fontSize=46&fontAlignY=40&desc=Desenvolvedor%20back-end%20Java&descColor=a9b1d6&descAlignY=62" alt="Cabeçalho" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=70A5FD&center=true&vCenter=true&width=520&lines=Java+%7C+Spring+%7C+MySQL;Aprendendo+na+pr%C3%A1tica%2C+um+commit+por+vez;Foco+em+c%C3%B3digo+limpo+e+boas+pr%C3%A1ticas" alt="Typing SVG" />
 
@@ -12,7 +12,7 @@
 
 ## 👋 Sobre mim
 
-Sou estudante do programa **+Devs2Blu (SESI/SENAI)**, com foco em **desenvolvimento back-end com Java**. Busco construir uma base sólida em lógica de programação, banco de dados e boas práticas, e transformar o que aprendo em projetos reais.
+Sou **desenvolvedor back-end Java**, formado no programa **+Devs2Blu (SESI/SENAI)**. Busco construir uma base sólida em lógica de programação, banco de dados e boas práticas, e transformar o que aprendo em projetos reais.
 
 Além do código, participo com frequência de **ações filantrópicas** e tenho **boa oratória**, o que me ajuda a comunicar ideias com clareza e a trabalhar bem em equipe.
 
@@ -23,7 +23,7 @@ Além do código, participo com frequência de **ações filantrópicas** e tenh
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,idea,vscode&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,gitlab,idea,vscode&theme=dark" alt="Tech stack" />
 </p>
 
 ---
